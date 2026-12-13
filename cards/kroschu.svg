@@ -1,1 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="140" viewBox="0 0 840 140" role="img"><title>Kroschu</title><style>text{font-family:Arial,sans-serif}.mono{font-family:monospace;letter-spacing:1px}.serif{font-family:Georgia,'Times New Roman',serif}.ascii{font-family:'DejaVu Sans Mono',monospace;font-weight:700;white-space:pre} .reveal{animation:rise .65s ease-out both}.pulse{animation:glow 2s ease-in-out infinite alternate}.ascii{animation:ink .28s ease-out both;animation-delay:var(--delay)}.bar{transform-box:fill-box;transform-origin:bottom;animation:grow .9s ease-out both}.cell{animation:ink .5s ease-out both;animation-delay:var(--delay)}@keyframes rise{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}@keyframes ink{from{opacity:0}to{opacity:1}}@keyframes grow{from{transform:scaleY(0)}to{transform:scaleY(1)}}@keyframes glow{from{opacity:.45}to{opacity:1}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style><rect x="1" y="1" width="838" height="138" rx="8" fill="#f7f5ed" stroke="#d8d4c8"/><g class="reveal"><text x="28" y="30" fill="#2858c7" font-size="12" font-weight="650" class="mono">INTERNSHIP PROJECT</text><text x="28" y="62" fill="#24251f" font-size="24" font-weight="400" class="serif">KROSCHU — IT Stock Management</text><text x="28" y="91" fill="#65675e" font-size="15" font-weight="400" class="">Inventory management, REST APIs and NLP assistant.</text><text x="28" y="116" fill="#2858c7" font-size="13" font-weight="400" class="">PostgreSQL / Express / FastAPI / Docker</text><path d="M782 65 L798 49 M786 49 H798 V61" fill="none" stroke="#2858c7" stroke-width="1.8"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="140" viewBox="0 0 840 140" role="img" aria-label="KROSCHU — IT Stock Management"><title>KROSCHU — IT Stock Management</title><style>text{font-family:Arial,sans-serif}.mono{font-family:monospace;letter-spacing:1px}.serif{font-family:Georgia,'Times New Roman',serif}.ascii{font-family:'DejaVu Sans Mono',monospace;font-weight:700;white-space:pre}.count-frame,.shine,.glint{display:none}
+@keyframes enter{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+@keyframes ink{from{opacity:0}to{opacity:1}}
+@keyframes bounce{0%{opacity:0;transform:translateY(45px) rotate(-6deg) scale(.84)}60%{opacity:1;transform:translateY(-4px) rotate(1.5deg) scale(1.02)}82%{transform:translateY(2px) rotate(-.5deg) scale(.99)}100%{opacity:1;transform:none}}
+@keyframes pop{0%{opacity:0;transform:scale(.15)}68%{opacity:1;transform:scale(1.13)}100%{opacity:1;transform:scale(1)}}
+@keyframes grow{from{transform:scaleY(0);opacity:.35}to{transform:scaleY(1);opacity:1}}
+@keyframes slide{from{opacity:0;transform:translateX(-18px)}to{opacity:1;transform:translateX(0)}}
+@keyframes breathe{0%,100%{opacity:1}50%{opacity:.3}}
+@keyframes drift{0%,100%{transform:translate(0,0)}50%{transform:translate(3px,-3px)}}
+@keyframes sweep{0%{transform:translateX(-180px)}34%,100%{transform:translateX(430px)}}
+@keyframes frame{0%,99%{opacity:1}100%{opacity:0}}
+.enter,.slide,.tile,.cell,.bar,.arrow{transform-box:fill-box}
+.enter{animation:enter .85s cubic-bezier(.18,.72,.26,1) var(--d,0s) both}
+.slide{animation:slide .65s ease-out var(--d,0s) both}
+.tile{transform-origin:center;animation:bounce 1.15s cubic-bezier(.2,.72,.3,1) var(--d,0s) both}
+.ascii,.fade{animation:ink .35s ease-out var(--d,0s) both}
+.cell{transform-origin:center;animation:pop .48s ease-out var(--d,0s) both}
+.bar{transform-origin:bottom;animation:grow .92s cubic-bezier(.16,.8,.25,1) var(--d,0s) both}
+.pulse{animation:breathe 1.7s ease-in-out infinite}
+.arrow{animation:drift 1.85s ease-in-out infinite}
+.shine,.glint{display:inline}
+.glint{animation:sweep 6s ease-in-out var(--d,0s) infinite}
+.count-frame{display:inline;opacity:0;animation:frame var(--t) linear var(--d) forwards}
+.count-final{animation:ink .12s linear var(--d,0s) both}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transform:none!important}.count-frame,.shine,.glint{display:none!important}.count-final{opacity:1!important}}
+</style><rect x="1" y="1" width="838" height="138" rx="10" fill="#f7f5ed" stroke="#d8d4c8"/><text x="28" y="30" fill="#2858c7" font-size="12" font-weight="650" class="mono fade" style="--d:4.600s" >INTERNSHIP PROJECT</text><text x="28" y="62" fill="#24251f" font-size="24" font-weight="400" class="serif enter" style="--d:4.700s" >KROSCHU — IT Stock Management</text><text x="28" y="91" fill="#65675e" font-size="15" font-weight="400" class="enter" style="--d:4.820s" >Inventory management, REST APIs and NLP assistant.</text><text x="28" y="116" fill="#2858c7" font-size="13" font-weight="400" class="enter" style="--d:4.930s" >PostgreSQL / Express / FastAPI / Docker</text><g class="fade" style="--d:4.950s"><g class="arrow"><path d="M782 61 l12 -12 m-9 0 h9 v9" fill="none" stroke="#2858c7" stroke-width="1.7"/></g></g></svg>
