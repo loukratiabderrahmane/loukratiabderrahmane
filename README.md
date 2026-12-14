@@ -16,12 +16,16 @@
 
 ### Connect
 
-[LinkedIn](https://www.linkedin.com/in/abderrahmaneloukrati) · [GitHub repositories](https://github.com/loukratiabderrahmane?tab=repositories) · [Kaggle](https://www.kaggle.com/loukratiabderrahmane) · [Hugging Face](https://huggingface.co/LoukratiAbderrahmane)
+<p align="center">
+<a href="https://www.linkedin.com/in/abderrahmaneloukrati"><img src="./cards/connect-linkedin.svg" width="49%" alt="LinkedIn" /></a><a href="https://github.com/loukratiabderrahmane?tab=repositories"><img src="./cards/connect-github.svg" width="49%" alt="GitHub repositories" /></a><br>
+<a href="https://www.kaggle.com/loukratiabderrahmane"><img src="./cards/connect-kaggle.svg" width="49%" alt="Kaggle" /></a><a href="https://huggingface.co/LoukratiAbderrahmane"><img src="./cards/connect-huggingface.svg" width="49%" alt="Hugging Face" /></a>
+</p>
 
 ### Certifications
 
-- [Machine Learning Specialization](https://coursera.org/verify/specialization/PY3WLAC9K60W) — DeepLearning.AI & Stanford Online
-- [Introduction to Agile Development and Scrum](https://coursera.org/verify/8TWOXJH8QE8D) — IBM
-- Entrepreneurial Skills Pass — JA Worldwide / JA Europe
+<a href="https://coursera.org/verify/specialization/PY3WLAC9K60W"><img src="./cards/cert-ml.svg" width="100%" alt="Machine Learning Specialization — DeepLearning.AI and Stanford Online" /></a>
 
-<sub>Inspired by <a href="https://www.avivashishta.com/blog/github-profile-readme-animated-svg-cards">Avi Vashishta's animated SVG approach</a>. Personalized design and ASCII portrait.</sub>
+<a href="https://coursera.org/verify/8TWOXJH8QE8D"><img src="./cards/cert-ibm.svg" width="100%" alt="Introduction to Agile Development and Scrum — IBM" /></a>
+
+<img src="./cards/cert-esp.svg" width="100%" alt="Entrepreneurial Skills Pass — JA Worldwide / JA Europe, 96.43%" />
+
